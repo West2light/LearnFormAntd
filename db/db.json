@@ -1,0 +1,220 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Paracetamol 500mg",
+      "category": "Giảm đau - Hạ sốt",
+      "price": 15000,
+      "stock": 500,
+      "manufacturer": "DHG Pharma",
+      "expiryDate": "2026-12-31",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Hộp",
+        "conversion": 10
+      },
+      "description": "Thuốc giảm đau, hạ sốt"
+    },
+    {
+      "id": "2",
+      "name": "Amoxicillin 500mg",
+      "category": "Kháng sinh",
+      "price": 45000,
+      "stock": 200,
+      "manufacturer": "Traphaco",
+      "expiryDate": "2026-08-15",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Hộp",
+        "conversion": 20
+      },
+      "description": "Kháng sinh nhóm Penicillin"
+    },
+    {
+      "id": "3",
+      "name": "Vitamin C 1000mg",
+      "category": "Vitamin & Khoáng chất",
+      "price": 120000,
+      "stock": 150,
+      "manufacturer": "Imexpharm",
+      "expiryDate": "2027-03-20",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Lọ",
+        "conversion": 30
+      },
+      "description": "Bổ sung vitamin C"
+    },
+    {
+      "id": "4",
+      "name": "Thuốc ho Bổ phế",
+      "category": "Thuốc ho",
+      "price": 35000,
+      "stock": 300,
+      "manufacturer": "Hasan Dermato",
+      "expiryDate": "2026-10-10",
+      "unit": {
+        "primary": "ml",
+        "secondary": "Chai",
+        "conversion": 100
+      },
+      "description": "Thuốc ho dạng siro"
+    },
+    {
+      "id": "5",
+      "name": "Omeprazole 20mg",
+      "category": "Thuốc dạ dày",
+      "price": 55000,
+      "stock": 180,
+      "manufacturer": "Boston Pharma",
+      "expiryDate": "2026-06-30",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Vỉ",
+        "conversion": 14
+      },
+      "description": "Thuốc điều trị viêm loét dạ dày"
+    },
+    {
+      "id": "6",
+      "name": "Cetirizine 10mg",
+      "category": "Thuốc dị ứng",
+      "price": 25000,
+      "stock": 250,
+      "manufacturer": "Stada Vietnam",
+      "expiryDate": "2027-01-15",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Hộp",
+        "conversion": 10
+      },
+      "description": "Thuốc chống dị ứng"
+    },
+    {
+      "id": "7",
+      "name": "Glucose 5% 500ml",
+      "category": "Dung dịch truyền",
+      "price": 18000,
+      "stock": 100,
+      "manufacturer": "Vinphaco",
+      "expiryDate": "2026-09-25",
+      "unit": {
+        "primary": "ml",
+        "secondary": "Chai",
+        "conversion": 500
+      },
+      "description": "Dung dịch truyền tĩnh mạch"
+    },
+    {
+      "id": "8",
+      "name": "Metformin 850mg",
+      "category": "Thuốc tiểu đường",
+      "price": 65000,
+      "stock": 120,
+      "manufacturer": "OPC Pharma",
+      "expiryDate": "2026-11-20",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Hộp",
+        "conversion": 60
+      },
+      "description": "Thuốc điều trị đái tháo đường type 2"
+    },
+    {
+      "id": "d6dc",
+      "name": "test",
+      "category": "test123",
+      "price": 123456,
+      "stock": 1234,
+      "manufacturer": "DTP",
+      "expiryDate": "2025-12-12",
+      "unit": {
+        "primary": "5 viên",
+        "secondary": "1 vỉ",
+        "conversion": 5
+      },
+      "description": "good"
+    },
+    {
+      "id": "1a4e",
+      "name": "test123",
+      "category": "test1234",
+      "price": 15000,
+      "stock": 23,
+      "manufacturer": "DTP",
+      "expiryDate": "2025-12-26",
+      "unit": {
+        "primary": "5 viên",
+        "secondary": "1 vỉ",
+        "conversion": 5
+      },
+      "description": "rerasdaw"
+    },
+    {
+      "id": "14e8",
+      "name": "TestProduct1",
+      "category": "ProductAlpha",
+      "price": 300000,
+      "stock": 6000,
+      "manufacturer": "TestNSX1",
+      "expiryDate": "2025-12-31",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Hộp",
+        "conversion": 10,
+        "additionalUnits": []
+      },
+      "description": "very very good"
+    },
+    {
+      "id": "b017",
+      "name": "TestProduct2",
+      "category": "ProductAlpha2",
+      "price": 4000000,
+      "stock": 4000,
+      "manufacturer": "TestNSX1",
+      "expiryDate": "2025-12-31",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Vỉ",
+        "conversion": 10,
+        "additionalUnits": [
+          {
+            "unitName": "hộp",
+            "conversion": 5
+          },
+          {
+            "unitName": "thùng",
+            "conversion": 5
+          }
+        ]
+      },
+      "description": "very good"
+    },
+    {
+      "id": "be76",
+      "name": "TestProduct2",
+      "category": "ProductAlpha2",
+      "price": 4000000,
+      "stock": 4000,
+      "manufacturer": "TestNSX1",
+      "expiryDate": "2025-12-31",
+      "unit": {
+        "primary": "Viên",
+        "secondary": "Vỉ",
+        "conversion": 10,
+        "additionalUnits": [
+          {
+            "unitName": "hộp",
+            "conversion": 5
+          },
+          {
+            "unitName": "thùng",
+            "conversion": 5
+          }
+        ]
+      },
+      "description": "very good"
+    }
+  ]
+}
