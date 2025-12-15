@@ -1,13 +1,26 @@
 'use client';
 import React, { use } from 'react';
-import {Space, Table, Tag, Popconfirm, Button } from 'antd';
+import {Space, Table, Tag, Popconfirm, Button, message } from 'antd';
+import type { PopconfirmProps } from 'antd';
 import type { TableProps } from 'antd';
 import { useProducts} from '../hooks/useProducts';
-import { Product } from '../constants/IProduct'
-;
-const TableProduct: React.FC = () => {
-  const {products, isLoading, isError, error} = useProducts();
+import { Product } from '../constants/IProduct';
 
+const TableProduct: React.FC = () => {
+  const {products, isLoading, isError, error, deleteProduct} = useProducts();
+  const [messageApi, holder] = message.useMessage();
+  const confirm: PopconfirmProps['onConfirm'] = (e) => {
+    console.log(e);
+    messageApi.success('Click on Yes');
+    handleDelete
+  };
+  const cancel: PopconfirmProps['onCancel'] = (e) => {
+    console.log(e);
+    messageApi.error('Click on No');
+  }
+  const handleDelete = (id: number) => {
+    deleteProduct(id);
+  }
 const columns: TableProps<Product>['columns'] = [
   {
     title: 'ID',
@@ -68,8 +81,14 @@ const columns: TableProps<Product>['columns'] = [
           title = "Xoá sản phẩm"
           description = "Bạn có chắc chắn xoá sản phẩm này không?"
           cancelText = "Hủy"
+          onConfirm={() => handleDelete(record.id)}
+          onCancel={cancel}
         >
-          <Button type='link' size='small' danger> Xoá</Button>
+          <Button 
+          type='link'
+          size='small'
+          danger
+          data-id={record.id}> Xoá</Button>
         </Popconfirm>
       </Space>
     ),

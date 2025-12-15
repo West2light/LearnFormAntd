@@ -121,53 +121,7 @@
       "description": "Thuốc điều trị đái tháo đường type 2"
     },
     {
-      "id": "d6dc",
-      "name": "test",
-      "category": "test123",
-      "price": 123456,
-      "stock": 1234,
-      "manufacturer": "DTP",
-      "expiryDate": "2025-12-12",
-      "unit": {
-        "primary": "5 viên",
-        "secondary": "1 vỉ",
-        "conversion": 5
-      },
-      "description": "good"
-    },
-    {
-      "id": "1a4e",
-      "name": "test123",
-      "category": "test1234",
-      "price": 15000,
-      "stock": 23,
-      "manufacturer": "DTP",
-      "expiryDate": "2025-12-26",
-      "unit": {
-        "primary": "5 viên",
-        "secondary": "1 vỉ",
-        "conversion": 5
-      },
-      "description": "rerasdaw"
-    },
-    {
-      "id": "14e8",
-      "name": "TestProduct1",
-      "category": "ProductAlpha",
-      "price": 300000,
-      "stock": 6000,
-      "manufacturer": "TestNSX1",
-      "expiryDate": "2025-12-31",
-      "unit": {
-        "primary": "Viên",
-        "secondary": "Hộp",
-        "conversion": 10,
-        "additionalUnits": []
-      },
-      "description": "very very good"
-    },
-    {
-      "id": "b017",
+      "id": "2172",
       "name": "TestProduct2",
       "category": "ProductAlpha2",
       "price": 4000000,
@@ -185,36 +139,11 @@
           },
           {
             "unitName": "thùng",
-            "conversion": 5
+            "conversion": 10
           }
         ]
       },
-      "description": "very good"
-    },
-    {
-      "id": "be76",
-      "name": "TestProduct2",
-      "category": "ProductAlpha2",
-      "price": 4000000,
-      "stock": 4000,
-      "manufacturer": "TestNSX1",
-      "expiryDate": "2025-12-31",
-      "unit": {
-        "primary": "Viên",
-        "secondary": "Vỉ",
-        "conversion": 10,
-        "additionalUnits": [
-          {
-            "unitName": "hộp",
-            "conversion": 5
-          },
-          {
-            "unitName": "thùng",
-            "conversion": 5
-          }
-        ]
-      },
-      "description": "very good"
+      "description": "dưaawaw"
     }
   ]
 }

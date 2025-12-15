@@ -1,0 +1,9 @@
+node_modules/
+.next/
+build/
+dist/
+*.config.js
+.next
+.git
+.env.local
+Dockerfile
